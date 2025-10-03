@@ -1,0 +1,3 @@
+appName: gosca-app
+http:
+  port: 8080
